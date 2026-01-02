@@ -57,7 +57,8 @@ namespace Baxter
                     anim.AddRotationBoneAndParent(kv.Key, kv.Value, parent);
                 }
 
-                var frameCount = Mathf.FloorToInt(clip.length * Frequency);
+                // 最低1フレームは出力する（ポーズアニメーション対応）
+                var frameCount = Mathf.Max(1, Mathf.FloorToInt(clip.length * Frequency));
 
                 for (var i = 0; i < frameCount; i++)
                 {
