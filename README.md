@@ -17,7 +17,7 @@ Sample Project to convert AnimationClip asset to VRM Animation (.vrma) in Unity.
     - Releasesページで、unitypackageをダウンロードして導入するか、またはReleaseページの記述に従って `Packages/manifest.json` に下記のような参照を設定
 
 ```
-    "com.baxter.animation-clip-to-vrma": "https://github.com/malaybaku/AnimationClipToVrmaSample.git?path=/Assets/AnimationClipToVrma/Package#x.x.x",
+    "com.baxter.animation-clip-to-vrma": "https://github.com/malaybaku/AnimationClipToVrmaSample.git?path=/Assets/AnimationClipToVrma/Package#0.2.1",
 ```
 
 # Usage
